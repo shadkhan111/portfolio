@@ -1,0 +1,521 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<title>Shad Khan &mdash; Senior Business Analyst &amp; Product Consultant</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500&display=swap" rel="stylesheet">
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{
+  --ink:#0e0e0e;--ink2:#3a3a3a;--ink3:#6b6b6b;
+  --paper:#f7f4ef;--paper2:#ede9e2;--white:#fff;
+  --navy:#1a3a5c;--navy2:#2a5280;
+  --gold:#b8862e;--goldl:#d4a843;
+  --wa:#25D366;--green:#1a7a3a;--greenbg:#e8f7ee;
+  --bd:rgba(14,14,14,0.10);--bd2:rgba(14,14,14,0.18);
+  --serif:'Cormorant Garamond',Georgia,serif;
+  --sans:'DM Sans',system-ui,sans-serif;
+  --r:4px;--rl:12px;
+  --sh:0 2px 20px rgba(14,14,14,0.07),0 1px 4px rgba(14,14,14,0.05);
+  --shlg:0 8px 40px rgba(14,14,14,0.12),0 2px 8px rgba(14,14,14,0.06);
+  --tr:0.2s ease;
+}
+html{scroll-behavior:smooth}
+body{font-family:var(--sans);background:var(--paper);color:var(--ink);font-size:16px;line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+::-webkit-scrollbar{width:5px}::-webkit-scrollbar-track{background:var(--paper2)}::-webkit-scrollbar-thumb{background:var(--navy);border-radius:10px}
+
+/* NAV */
+nav{position:fixed;top:0;left:0;right:0;z-index:200;height:62px;padding:0 clamp(1.25rem,4vw,3rem);display:flex;align-items:center;justify-content:space-between;gap:1rem;background:rgba(247,244,239,0.94);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--bd);transition:box-shadow var(--tr)}
+nav.sc{box-shadow:0 2px 16px rgba(14,14,14,0.08)}
+.nlogo{font-family:var(--serif);font-size:20px;font-weight:600;color:var(--navy);text-decoration:none;white-space:nowrap}
+.nlinks{display:flex;align-items:center;gap:2px;list-style:none}
+.nlinks a{font-size:13px;color:var(--ink2);text-decoration:none;padding:6px 11px;border-radius:var(--r);transition:all var(--tr)}
+.nlinks a:hover{color:var(--navy);background:var(--paper2)}
+.nlinks .nr{color:var(--gold);font-weight:500}
+.nlinks .nr:hover{background:rgba(184,134,46,0.1)!important}
+.nlinks .nc{background:var(--navy);color:var(--white)!important;font-weight:500}
+.nlinks .nc:hover{background:var(--navy2)!important}
+.ham{display:none;flex-direction:column;gap:5px;cursor:pointer;background:none;border:none;padding:6px;border-radius:var(--r)}
+.ham span{display:block;width:22px;height:1.5px;background:var(--ink);border-radius:2px;transition:all 0.3s}
+.ham.op span:nth-child(1){transform:translateY(6.5px) rotate(45deg)}
+.ham.op span:nth-child(2){opacity:0;transform:scaleX(0)}
+.ham.op span:nth-child(3){transform:translateY(-6.5px) rotate(-45deg)}
+.mmenu{display:none;position:fixed;top:62px;left:0;right:0;z-index:199;background:var(--paper);border-bottom:1px solid var(--bd);padding:0.75rem 1.5rem 1.25rem;flex-direction:column;gap:2px;box-shadow:0 8px 24px rgba(14,14,14,0.08)}
+.mmenu.op{display:flex}
+.mmenu a{padding:11px 12px;font-size:15px;color:var(--ink2);text-decoration:none;border-radius:var(--r);transition:background var(--tr)}
+.mmenu a:hover{background:var(--paper2)}
+.mmenu .mr{color:var(--gold);font-weight:500}
+.mmenu .mc{background:var(--navy);color:var(--white);text-align:center;margin-top:6px}
+
+/* BUTTONS */
+.btn{display:inline-flex;align-items:center;gap:8px;padding:11px 22px;border-radius:var(--r);font-size:13.5px;font-weight:500;font-family:var(--sans);text-decoration:none;border:none;cursor:pointer;transition:all var(--tr);white-space:nowrap;line-height:1}
+.btn:hover{transform:translateY(-1px)}.btn:active{transform:translateY(0)}
+.btn svg{width:15px;height:15px;flex-shrink:0}
+.bn{background:var(--navy);color:var(--white)}.bn:hover{background:var(--navy2)}
+.bo{background:transparent;color:var(--navy);border:1.5px solid var(--navy)}.bo:hover{background:var(--navy);color:var(--white)}
+.bw{background:var(--wa);color:var(--white)}.bw:hover{background:#1fb559}
+.bg{background:var(--gold);color:var(--white)}.bg:hover{background:#a07428}
+.be{background:transparent;color:var(--ink2);border:1.5px solid var(--bd2)}.be:hover{border-color:var(--navy);color:var(--navy)}
+
+/* HERO */
+.hero{min-height:100vh;display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:4rem;padding:calc(62px + 3rem) clamp(1.5rem,5vw,5rem) 4rem;position:relative;overflow:hidden}
+.hbc{position:absolute;pointer-events:none;border-radius:50%;opacity:0.06}
+.hbc1{width:560px;height:560px;background:var(--navy);top:-140px;right:-140px}
+.hbc2{width:320px;height:320px;background:var(--gold);bottom:-60px;left:-80px}
+.htxt{animation:fu 0.75s ease both}
+.heyebrow{display:inline-flex;align-items:center;gap:9px;font-size:11.5px;font-weight:500;letter-spacing:1.3px;text-transform:uppercase;color:var(--gold);margin-bottom:1.1rem}
+.heyebrow::before{content:'';display:block;width:28px;height:1px;background:var(--gold)}
+.hero h1{font-family:var(--serif);font-size:clamp(38px,5vw,68px);font-weight:600;line-height:1.07;color:var(--ink);margin-bottom:1.1rem;letter-spacing:-0.4px}
+.hero h1 em{font-style:italic;color:var(--navy)}
+.hsub{font-size:15px;color:var(--ink3);line-height:1.75;max-width:460px;margin-bottom:1.75rem;font-weight:300}
+.hactions{display:flex;flex-wrap:wrap;gap:9px;margin-bottom:2.5rem}
+.hstats{display:flex;gap:2.5rem;flex-wrap:wrap}
+.hsn{font-family:var(--serif);font-size:30px;font-weight:600;color:var(--navy);line-height:1}
+.hsl{font-size:11.5px;color:var(--ink3);margin-top:3px;font-weight:300}
+.hvis{display:flex;justify-content:center;align-items:center;animation:fu 0.75s 0.12s ease both}
+.pcard{background:var(--white);border-radius:20px;padding:2.25rem 2rem;box-shadow:var(--shlg);width:100%;max-width:340px;border:1px solid var(--bd);position:relative}
+.pcard::after{content:'';position:absolute;bottom:-10px;right:-10px;width:100%;height:100%;border-radius:20px;border:1px solid var(--bd2);z-index:-1;background:var(--paper2)}
+.pav{width:68px;height:68px;border-radius:50%;background:linear-gradient(135deg,var(--navy),var(--navy2));display:flex;align-items:center;justify-content:center;font-family:var(--serif);font-size:24px;font-weight:600;color:var(--white);margin-bottom:0.9rem;border:3px solid var(--paper);box-shadow:0 0 0 1px var(--bd)}
+.pname{font-family:var(--serif);font-size:21px;font-weight:600;color:var(--ink);margin-bottom:2px}
+.ptitle{font-size:12px;color:var(--gold);font-weight:500;letter-spacing:0.3px;margin-bottom:1.1rem}
+.ptags{display:flex;flex-wrap:wrap;gap:5px;margin-bottom:1.25rem}
+.ptag{font-size:11.5px;padding:4px 10px;border-radius:20px;background:var(--paper);color:var(--ink2);border:1px solid var(--bd2)}
+.ptag.sol{background:var(--navy);color:var(--white);border-color:var(--navy)}
+.pdiv{height:1px;background:var(--bd);margin-bottom:1.1rem}
+.prow{display:flex;align-items:center;gap:10px;font-size:13px;color:var(--ink2);margin-bottom:8px;text-decoration:none;transition:color var(--tr)}
+.prow:hover{color:var(--navy)}
+.prow svg{width:14px;height:14px;color:var(--ink3);flex-shrink:0}
+.pbadge{display:inline-flex;align-items:center;gap:7px;font-size:11.5px;color:var(--green);background:var(--greenbg);padding:5px 11px;border-radius:20px;margin-top:1rem;font-weight:500}
+.dot{width:7px;height:7px;border-radius:50%;background:#25a855;animation:pulse 2s infinite}
+@keyframes pulse{0%,100%{opacity:1;transform:scale(1)}50%{opacity:0.5;transform:scale(0.8)}}
+
+/* SECTIONS */
+.sec{padding:clamp(60px,8vw,100px) clamp(1.5rem,5vw,5rem)}
+.sec.alt{background:var(--white)}
+.seye{font-size:11px;font-weight:500;letter-spacing:1.4px;text-transform:uppercase;color:var(--gold);margin-bottom:0.5rem}
+.stitle{font-family:var(--serif);font-size:clamp(28px,3.5vw,44px);font-weight:600;color:var(--ink);line-height:1.15;margin-bottom:2.5rem}
+.stitle.t{margin-bottom:1.25rem}
+
+/* METRICS */
+.mgrid{display:grid;grid-template-columns:repeat(3,1fr);border:1px solid var(--bd);border-radius:var(--rl);overflow:hidden}
+.mbox{background:var(--white);padding:2rem 1.5rem;text-align:center;border-right:1px solid var(--bd);border-bottom:1px solid var(--bd)}
+.mbox:nth-child(3n){border-right:none}
+.mbox:nth-last-child(-n+3){border-bottom:none}
+.mnum{font-family:var(--serif);font-size:46px;font-weight:600;color:var(--navy);line-height:1;margin-bottom:0.4rem}
+.mlbl{font-size:12.5px;color:var(--ink3);font-weight:300;line-height:1.45;max-width:160px;margin:0 auto}
+
+/* EXPERTISE */
+.expgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1.25rem}
+.expc{background:var(--paper);border:1px solid var(--bd);border-radius:var(--rl);padding:1.75rem;transition:box-shadow var(--tr),transform var(--tr)}
+.expc:hover{box-shadow:var(--sh);transform:translateY(-2px)}
+.expico{font-size:24px;margin-bottom:0.9rem}
+.expname{font-size:15px;font-weight:500;color:var(--ink);margin-bottom:0.4rem}
+.expdesc{font-size:13.5px;color:var(--ink3);line-height:1.65;font-weight:300;margin-bottom:0.85rem}
+.chips{display:flex;flex-wrap:wrap;gap:5px}
+.chip{font-size:11px;padding:3px 9px;border-radius:3px;background:rgba(26,58,92,0.08);color:var(--navy);font-weight:500}
+
+/* TIMELINE */
+.tl{position:relative;display:flex;flex-direction:column}
+.tl::before{content:'';position:absolute;left:19px;top:20px;bottom:20px;width:1px;background:linear-gradient(to bottom,var(--navy),rgba(26,58,92,0.15))}
+.tli{display:flex;gap:1.5rem;padding-bottom:2rem}
+.tli:last-child{padding-bottom:0}
+.tldot{flex-shrink:0;width:38px;height:38px;border-radius:50%;background:var(--white);border:2px solid var(--navy);display:flex;align-items:center;justify-content:center;font-size:12px;font-weight:600;color:var(--navy);position:relative;z-index:1;font-family:var(--serif);box-shadow:0 0 0 4px var(--paper)}
+.sec.alt .tldot{box-shadow:0 0 0 4px var(--white)}
+.tlb{flex:1;background:var(--white);border:1px solid var(--bd);border-radius:var(--rl);padding:1.5rem;transition:box-shadow var(--tr)}
+.sec.alt .tlb{background:var(--paper)}
+.tlb:hover{box-shadow:var(--sh)}
+.tltop{display:flex;justify-content:space-between;align-items:flex-start;gap:0.75rem;flex-wrap:wrap;margin-bottom:3px}
+.tltitle{font-size:15.5px;font-weight:500;color:var(--ink)}
+.tldate{font-size:11.5px;color:var(--ink3);background:var(--paper);padding:3px 10px;border-radius:3px;white-space:nowrap}
+.sec.alt .tldate{background:var(--white)}
+.tlco{font-size:13px;color:var(--navy);font-weight:500;margin-bottom:0.85rem}
+.tlul{list-style:none;padding:0;display:flex;flex-direction:column;gap:5px}
+.tlul li{font-size:13.5px;color:var(--ink2);line-height:1.65;padding-left:16px;position:relative;font-weight:300}
+.tlul li::before{content:'';position:absolute;left:0;top:9px;width:5px;height:5px;border-radius:50%;background:var(--gold)}
+.tlul li strong{font-weight:500;color:var(--ink)}
+.tlchips{display:flex;flex-wrap:wrap;gap:5px;margin-top:0.85rem}
+.tlchip{font-size:11px;padding:3px 8px;border-radius:3px;background:var(--paper);color:var(--ink3);border:1px solid var(--bd)}
+.sec.alt .tlchip{background:var(--white)}
+
+/* AI TOOLS BOX */
+.aibox{margin-top:1rem;background:linear-gradient(135deg,rgba(26,58,92,0.04),rgba(184,134,46,0.04));border:1px solid rgba(26,58,92,0.15);border-radius:var(--r);padding:1.1rem 1.25rem}
+.aih{font-size:11.5px;font-weight:500;letter-spacing:0.8px;text-transform:uppercase;color:var(--navy);margin-bottom:0.7rem;display:flex;align-items:center;gap:7px}
+.aih::before{content:'🤖';font-size:14px}
+.airow{display:flex;gap:10px;align-items:flex-start;padding:6px 0}
+.airow:not(:last-child){border-bottom:1px solid rgba(26,58,92,0.08)}
+.ainum{font-family:var(--serif);font-size:20px;font-weight:600;color:var(--gold);line-height:1;flex-shrink:0;width:22px}
+.ainame{font-size:13px;font-weight:500;color:var(--navy);margin-bottom:2px}
+.aidesc{font-size:12.5px;color:var(--ink3);font-weight:300;line-height:1.5}
+
+/* SKILLS */
+.skgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1.25rem}
+.skg{background:var(--paper);border:1px solid var(--bd);border-radius:var(--rl);padding:1.5rem}
+.sec.alt .skg{background:var(--white)}
+.sgt{font-size:11.5px;font-weight:500;letter-spacing:0.8px;text-transform:uppercase;color:var(--gold);margin-bottom:0.85rem}
+.skchips{display:flex;flex-wrap:wrap;gap:6px}
+.skc{font-size:13px;padding:5px 12px;border-radius:var(--r);background:var(--white);color:var(--ink2);border:1px solid var(--bd2);font-weight:300;transition:all var(--tr);cursor:default}
+.sec.alt .skc{background:var(--paper)}
+.skc:hover{background:var(--navy);color:var(--white);border-color:var(--navy)}
+.skc.f,.sec.alt .skc.f{background:var(--navy);color:var(--white);border-color:var(--navy);font-weight:400}
+
+/* CERTS */
+.certgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1rem}
+.certc{display:flex;align-items:flex-start;gap:1rem;background:var(--white);border:1px solid var(--bd);border-radius:var(--rl);padding:1.1rem 1.25rem;transition:box-shadow var(--tr)}
+.certc:hover{box-shadow:var(--sh)}
+.certico{width:38px;height:38px;border-radius:8px;background:var(--navy);display:flex;align-items:center;justify-content:center;font-size:17px;flex-shrink:0}
+.certn{font-size:13.5px;font-weight:500;color:var(--ink);margin-bottom:2px;line-height:1.4}
+.certi{font-size:12px;color:var(--ink3);font-weight:300}
+
+/* EDU */
+.edulist{display:flex;flex-direction:column;gap:1rem;margin-top:2rem}
+.edui{background:var(--white);border:1px solid var(--bd);border-radius:var(--rl);padding:1.25rem 1.5rem;display:flex;align-items:center;gap:1.25rem;flex-wrap:wrap}
+.eduico{font-size:24px;flex-shrink:0}
+.edud{font-size:14.5px;font-weight:500;color:var(--ink);margin-bottom:3px}
+.edus{font-size:13px;color:var(--navy);font-weight:400}
+.eduy{font-size:12px;color:var(--ink3);font-weight:300;margin-top:2px}
+
+/* CONTACT */
+.consec{background:var(--ink)}
+.conlay{display:grid;grid-template-columns:1fr 1fr;gap:5rem;align-items:start}
+.conintro{font-size:15px;color:rgba(255,255,255,0.5);line-height:1.75;font-weight:300;margin-bottom:2rem}
+.conbtns{display:flex;flex-wrap:wrap;gap:9px}
+.conlinks{display:flex;flex-direction:column;gap:10px;margin-top:0.5rem}
+.clink{display:flex;align-items:center;gap:13px;padding:13px 16px;background:rgba(255,255,255,0.05);border:1px solid rgba(255,255,255,0.1);border-radius:var(--rl);text-decoration:none;color:var(--white);font-size:14px;transition:all var(--tr)}
+.clink:hover{background:rgba(255,255,255,0.1);border-color:rgba(255,255,255,0.2);transform:translateX(4px)}
+.clico{width:40px;height:40px;border-radius:9px;display:flex;align-items:center;justify-content:center;font-size:18px;flex-shrink:0}
+.cllbl{font-size:11px;color:rgba(255,255,255,0.4);margin-bottom:2px;font-weight:300}
+.clval{font-size:14px;font-weight:400}
+.clarr{margin-left:auto;color:rgba(255,255,255,0.3);font-size:18px;transition:transform var(--tr)}
+.clink:hover .clarr{transform:translateX(3px)}
+
+/* FOOTER */
+footer{background:#080808;padding:1.75rem clamp(1.5rem,5vw,5rem);display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:1rem}
+.fname{font-family:var(--serif);font-size:17px;font-weight:600;color:rgba(255,255,255,0.8)}
+.fsub{font-size:12px;color:rgba(255,255,255,0.35);margin-top:3px}
+.flinks{display:flex;gap:1.25rem;flex-wrap:wrap}
+.flinks a{font-size:12px;color:rgba(255,255,255,0.35);text-decoration:none;transition:color var(--tr)}
+.flinks a:hover{color:rgba(255,255,255,0.75)}
+
+/* ANIM */
+@keyframes fu{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:translateY(0)}}
+.rv{opacity:0;transform:translateY(22px);transition:opacity 0.65s ease,transform 0.65s ease}
+.rv.vis{opacity:1;transform:translateY(0)}
+.d1{transition-delay:0.1s}.d2{transition-delay:0.2s}.d3{transition-delay:0.3s}.d4{transition-delay:0.4s}
+
+/* RESPONSIVE */
+@media(max-width:1024px){.hero{gap:2.5rem}.conlay{gap:3rem}}
+@media(max-width:860px){
+  .hero{grid-template-columns:1fr;padding-top:calc(62px + 2.5rem)}
+  .hvis{order:-1}.pcard{max-width:420px}
+  .nlinks{display:none}.ham{display:flex}
+  .conlay{grid-template-columns:1fr;gap:2.5rem}
+  .mgrid{grid-template-columns:repeat(2,1fr)}
+  .mbox:nth-child(2n){border-right:none}
+  .mbox:nth-child(3n){border-right:1px solid var(--bd)}
+}
+@media(max-width:560px){
+  .hero{padding:calc(62px + 2rem) 1.25rem 3rem}
+  .sec{padding:55px 1.25rem}
+  .hstats{gap:1.5rem}.hsn{font-size:26px}
+  .hactions{gap:7px}.btn{padding:10px 16px;font-size:13px}
+  .mgrid{grid-template-columns:1fr 1fr}.mnum{font-size:36px}
+  .tl::before{left:14px}.tldot{width:30px;height:30px;font-size:11px}
+  .skgrid{grid-template-columns:1fr}
+  footer{flex-direction:column;align-items:flex-start;gap:0.75rem}
+  .flinks{gap:1rem}
+}
+</style>
+</head>
+<body>
+
+<nav id="nav">
+  <a href="#top" class="nlogo">Shad Khan</a>
+  <ul class="nlinks">
+    <li><a href="#about">About</a></li>
+    <li><a href="#experience">Experience</a></li>
+    <li><a href="#skills">Skills</a></li>
+    <li><a href="#certs">Certs</a></li>
+    <li><a href="https://drive.google.com/uc?export=download&id=1y4zHi9BeO5oA9gV5_DoUQ0TBwxSoQJJW" target="_blank" class="nr">&#8595; Resume</a></li>
+    <li><a href="#contact" class="nc">Contact</a></li>
+  </ul>
+  <button class="ham" id="ham" aria-label="Toggle menu">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+<div class="mmenu" id="mm">
+  <a href="#about" onclick="cm()">About</a>
+  <a href="#experience" onclick="cm()">Experience</a>
+  <a href="#skills" onclick="cm()">Skills</a>
+  <a href="#certs" onclick="cm()">Certifications</a>
+  <a href="https://drive.google.com/uc?export=download&id=1y4zHi9BeO5oA9gV5_DoUQ0TBwxSoQJJW" target="_blank" class="mr" onclick="cm()">&#8595; Download Resume</a>
+  <a href="#contact" onclick="cm()" class="mc">Contact Me</a>
+</div>
+
+<!-- HERO -->
+<div class="hero" id="top">
+  <div class="hbc hbc1"></div>
+  <div class="hbc hbc2"></div>
+  <div class="htxt">
+    <div class="heyebrow">Open to opportunities</div>
+    <h1>Senior Business<br><em>Analyst</em> &amp;<br>Product Consultant</h1>
+    <p class="hsub">I translate complex business problems into scalable digital solutions &mdash; from requirements gathering to delivery and UAT sign-off. Enterprise clients across the US, Germany, Ireland, and Southeast Asia.</p>
+    <div class="hactions">
+      <a href="tel:+919307913045" class="btn bn">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 9.8 19.79 19.79 0 01.01 1.17 2 2 0 012 .01h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.09 7.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
+        Call
+      </a>
+      <a href="https://wa.me/919307913045?text=Hi%20Shad%2C%20I%20came%20across%20your%20portfolio%20and%20would%20love%20to%20connect!" target="_blank" class="btn bw">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+        WhatsApp
+      </a>
+      <a href="mailto:shadkhan.job@gmail.com?subject=Let's%20connect!" class="btn be">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+        Email
+      </a>
+      <a href="https://drive.google.com/uc?export=download&id=1y4zHi9BeO5oA9gV5_DoUQ0TBwxSoQJJW" target="_blank" class="btn bg">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+        Download CV
+      </a>
+    </div>
+    <div class="hstats">
+      <div><div class="hsn">8+</div><div class="hsl">Years experience</div></div>
+      <div><div class="hsn">$17M+</div><div class="hsl">Projects managed</div></div>
+      <div><div class="hsn">3</div><div class="hsl">AI tools built</div></div>
+      <div><div class="hsn">4</div><div class="hsl">Countries</div></div>
+    </div>
+  </div>
+  <div class="hvis">
+    <div class="pcard">
+      <div class="pav">SK</div>
+      <div class="pname">Shad Khan</div>
+      <div class="ptitle">Senior Business Analyst &amp; Product Consultant</div>
+      <div class="ptags">
+        <span class="ptag sol">AI Automation</span>
+        <span class="ptag">Banking</span>
+        <span class="ptag">E-Government</span>
+        <span class="ptag">Lean Six Sigma BB</span>
+        <span class="ptag">Agile</span>
+      </div>
+      <div class="pdiv"></div>
+      <a href="tel:+919307913045" class="prow">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 9.8 19.79 19.79 0 01.01 1.17 2 2 0 012 .01h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.09 7.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
+        +91 93079 13045
+      </a>
+      <a href="mailto:shadkhan.job@gmail.com" class="prow">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+        shadkhan.job@gmail.com
+      </a>
+      <a href="https://linkedin.com/in/shadkhan1993" target="_blank" class="prow">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6zM2 9h4v12H2z"/><circle cx="4" cy="4" r="2"/></svg>
+        linkedin.com/in/shadkhan1993
+      </a>
+      <div class="pbadge"><div class="dot"></div>Available for new roles</div>
+    </div>
+  </div>
+</div>
+
+<!-- ABOUT -->
+<section class="sec alt" id="about">
+  <div class="seye">Impact by the numbers</div>
+  <div class="stitle">Measurable results,<br>every engagement</div>
+  <div class="mgrid rv">
+    <div class="mbox"><div class="mnum">70%</div><div class="mlbl">Reduction in customer response time via AI chatbots</div></div>
+    <div class="mbox"><div class="mnum">80%</div><div class="mlbl">CSAT score improvement across deployed solutions</div></div>
+    <div class="mbox"><div class="mnum">99%</div><div class="mlbl">Process efficiency gain delivered at Accenture</div></div>
+    <div class="mbox"><div class="mnum">50%</div><div class="mlbl">UAT cycle time reduction via structured test scenarios</div></div>
+    <div class="mbox"><div class="mnum">40%</div><div class="mlbl">Operational cost cut for AI chatbot clients</div></div>
+    <div class="mbox"><div class="mnum">$17M+</div><div class="mlbl">Total project value managed for FHWA DOT</div></div>
+  </div>
+  <div style="margin-top:5rem">
+    <div class="seye">Domain expertise</div>
+    <div class="stitle">Industries I have transformed</div>
+    <div class="expgrid">
+      <div class="expc rv d1"><div class="expico">&#127974;</div><div class="expname">Retail Banking</div><div class="expdesc">Digital teller applications, loan eligibility engines, credit card recommendations using SCHUFA and FICO scores, API integrations, and end to end UAT coverage.</div><div class="chips"><span class="chip">Commerzbank</span><span class="chip">Bank of New York</span></div></div>
+      <div class="expc rv d2"><div class="expico">&#127963;</div><div class="expname">E-Government</div><div class="expdesc">Citizen service portals with biometric authentication, social security workflows, and a $17M+ construction management platform for the US Department of Transportation.</div><div class="chips"><span class="chip">Ireland Gov</span><span class="chip">US DOT / FHWA</span></div></div>
+      <div class="expc rv d3"><div class="expico">&#129302;</div><div class="expname">AI &amp; Chatbot Automation</div><div class="expdesc">End to end conversational AI solutioning on Yellow.ai including chatbot and voice bot design, workflow automation, CSAT optimization, and real time analytics.</div><div class="chips"><span class="chip">Petronas</span><span class="chip">AIA</span><span class="chip">Zalora</span><span class="chip">Decathlon</span><span class="chip">Kantar</span></div></div>
+      <div class="expc rv d4"><div class="expico">&#127959;</div><div class="expname">Construction Technology</div><div class="expdesc">SaaS construction lifecycle management on Aurigo Masterworks including project initiation, fund allocation, bidding, payments, and custom AI tools to automate BA workflows.</div><div class="chips"><span class="chip">Aurigo</span><span class="chip">FHWA Phase 1 &amp; 2</span></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- EXPERIENCE -->
+<section class="sec" id="experience">
+  <div class="seye">Career timeline</div>
+  <div class="stitle">Where I have made impact</div>
+  <div class="tl">
+
+    <div class="tli rv">
+      <div class="tldot">A</div>
+      <div class="tlb">
+        <div class="tltop"><div class="tltitle">Senior Business Analyst</div><div class="tldate">Apr 2023 &ndash; Present</div></div>
+        <div class="tlco">Aurigo Software Technologies &nbsp;&middot;&nbsp; Bengaluru, India</div>
+        <ul class="tlul">
+          <li>Promoted to Senior BA within <strong>2 years</strong> for consistently delivering high impact SaaS construction management solutions for the U.S. Department of Transportation (FHWA).</li>
+          <li>Led a <strong>$7M FHWA/DOT Phase 1 engagement</strong>, architecting end to end construction lifecycle modules on Aurigo Masterworks. Successfully secured a <strong>$10M Phase 2 contract</strong> renewal.</li>
+          <li>Managed a <strong>$2M cloud migration project</strong>, transitioning legacy systems to cloud based MW infrastructure and achieving a <strong>20% reduction in operational costs</strong>.</li>
+          <li>Processed a <strong>$200K Change Order</strong>, contributing to a <strong>10% increase in project revenue</strong>.</li>
+          <li>Delivered Agile solutions reducing project delivery time by <strong>20%</strong> and boosting team productivity by <strong>25%</strong>.</li>
+          <li>Created and maintained comprehensive BRD, FRS, HLD, and DLD documentation; led UAT and SIT sessions with hands-on client training.</li>
+        </ul>
+        <div class="aibox">
+          <div class="aih">Proprietary AI Tools Built</div>
+          <div class="airow">
+            <div class="ainum">1</div>
+            <div><div class="ainame">PBI Migration Tool</div><div class="aidesc">Auto-generates all standard Product Backlog Items at the initiation of a new Masterworks project, eliminating manual BA setup effort entirely.</div></div>
+          </div>
+          <div class="airow">
+            <div class="ainum">2</div>
+            <div><div class="ainame">Data Dictionary Generator</div><div class="aidesc">Creates structured data dictionaries directly from form designs using pattern recognition, significantly reducing documentation turnaround time.</div></div>
+          </div>
+          <div class="airow">
+            <div class="ainum">3</div>
+            <div><div class="ainame">User Story Generator</div><div class="aidesc">Converts Functional Specification Documents into ready to use user stories, streamlining the handoff between BA and development teams.</div></div>
+          </div>
+        </div>
+        <div class="tlchips"><span class="tlchip">Aurigo Masterworks</span><span class="tlchip">Agile</span><span class="tlchip">BRD/FRS/HLD/DLD</span><span class="tlchip">UAT &amp; SIT</span><span class="tlchip">AI Tools</span><span class="tlchip">Cloud Migration</span></div>
+      </div>
+    </div>
+
+    <div class="tli rv">
+      <div class="tldot">Y</div>
+      <div class="tlb">
+        <div class="tltop"><div class="tltitle">Senior Business Analyst</div><div class="tldate">Oct 2022 &ndash; Apr 2023</div></div>
+        <div class="tlco">Yellow.ai &nbsp;&middot;&nbsp; Mumbai, India</div>
+        <ul class="tlul">
+          <li>Owned <strong>8 enterprise accounts</strong> across Southeast Asia, delivering <strong>7 AI chatbot and voice bot solutions</strong> across multiple channels spanning Retail, Ecommerce, and Banking.</li>
+          <li>Implemented Yellow.ai powered AI solutions reducing customer response time by <strong>70%</strong>, boosting CSAT by <strong>80%</strong>, and cutting operational costs by <strong>40%</strong>.</li>
+          <li>Reduced UAT cycle time by <strong>50%</strong> by developing <strong>20+ structured test scenarios</strong> mapped to FRD and RTM.</li>
+          <li>Identified automation opportunities and redefined workflows, ensuring alignment between client goals and technical deliverables.</li>
+        </ul>
+        <div class="tlchips"><span class="tlchip">Yellow.ai</span><span class="tlchip">Conversational AI</span><span class="tlchip">Chatbot Design</span><span class="tlchip">Southeast Asia</span><span class="tlchip">UAT</span></div>
+      </div>
+    </div>
+
+    <div class="tli rv">
+      <div class="tldot">I</div>
+      <div class="tlb">
+        <div class="tltop"><div class="tltitle">Senior Associate Consultant</div><div class="tldate">May 2021 &ndash; Oct 2022</div></div>
+        <div class="tlco">Infosys Limited &nbsp;&middot;&nbsp; Pune, India</div>
+        <ul class="tlul">
+          <li>Conducted root cause analysis to identify and resolve process inefficiencies within complex enterprise workflows.</li>
+          <li>Gathered requirements through client interviews, surveys, and workshops; produced BRD, FRS, HLD, and DLD documentation.</li>
+          <li>Acted as functional consultant bridging business stakeholders and technical teams across sprint cycles.</li>
+          <li>Produced reusable knowledge transfer documentation, standardizing processes and reducing onboarding time for new team members.</li>
+        </ul>
+        <div class="tlchips"><span class="tlchip">RCA</span><span class="tlchip">Requirements Gathering</span><span class="tlchip">BRD/FRS</span><span class="tlchip">Agile</span></div>
+      </div>
+    </div>
+
+    <div class="tli rv">
+      <div class="tldot" style="font-size:10px">Ac</div>
+      <div class="tlb">
+        <div class="tltop"><div class="tltitle">Application Developer Analyst</div><div class="tldate">Mar 2016 &ndash; May 2019</div></div>
+        <div class="tlco">Accenture Solutions &nbsp;&middot;&nbsp; Gurugram, India</div>
+        <ul class="tlul">
+          <li>Drove a <strong>99% efficiency improvement</strong> across two client business processes through workflow redesign and redundancy elimination, resulting in significant cost savings.</li>
+          <li>Conducted end to end testing including functional, regression, UAT, integration, and performance testing to ensure full client alignment.</li>
+          <li>Served as liaison between business and technical teams, translating requirements into actionable technical solutions.</li>
+          <li>Prepared monthly project health reports in collaboration with QA teams to gauge operating inefficiencies.</li>
+        </ul>
+        <div class="tlchips"><span class="tlchip">Functional Testing</span><span class="tlchip">UAT</span><span class="tlchip">Process Optimization</span><span class="tlchip">Workflow Analysis</span></div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- SKILLS -->
+<section class="sec alt" id="skills">
+  <div class="seye">Technical toolkit</div>
+  <div class="stitle">Skills &amp; capabilities</div>
+  <div class="skgrid">
+    <div class="skg rv"><div class="sgt">Business Analysis</div><div class="skchips"><span class="skc f">Requirements Gathering</span><span class="skc f">BRD / FRD / SRS</span><span class="skc">HLD / DLD</span><span class="skc">User Stories</span><span class="skc">RTM</span><span class="skc">Stakeholder Management</span><span class="skc">Backlog Grooming</span><span class="skc">Sprint Planning</span><span class="skc">UAT &amp; SIT</span></div></div>
+    <div class="skg rv d1"><div class="sgt">AI &amp; Automation</div><div class="skchips"><span class="skc f">Yellow.ai</span><span class="skc f">Generative AI</span><span class="skc f">Conversational AI</span><span class="skc">Prompt Engineering</span><span class="skc">Chatbot Design</span><span class="skc">Voice Bot</span><span class="skc">AI Driven Automation</span><span class="skc">ML for Business</span></div></div>
+    <div class="skg rv d2"><div class="sgt">Process &amp; Methodology</div><div class="skchips"><span class="skc f">Lean Six Sigma Black Belt</span><span class="skc f">Agile / Scrum</span><span class="skc">Waterfall</span><span class="skc">Root Cause Analysis</span><span class="skc">BPMN</span><span class="skc">Process Flow Documentation</span><span class="skc">Change Management</span></div></div>
+    <div class="skg rv d3"><div class="sgt">Tools &amp; Platforms</div><div class="skchips"><span class="skc f">Azure DevOps</span><span class="skc">Jira</span><span class="skc">Postman</span><span class="skc">SQL</span><span class="skc">SSRS</span><span class="skc">Lucidchart</span><span class="skc">Visio</span><span class="skc">Draw.io</span><span class="skc">MS Excel</span><span class="skc">Aurigo Masterworks</span></div></div>
+  </div>
+</section>
+
+<!-- CERTIFICATIONS -->
+<section class="sec" id="certs">
+  <div class="seye">Credentials</div>
+  <div class="stitle">Certifications &amp; education</div>
+  <div class="certgrid">
+    <div class="certc rv"><div class="certico">&#127919;</div><div><div class="certn">Lean Six Sigma Black Belt</div><div class="certi">RTIAC</div></div></div>
+    <div class="certc rv d1"><div class="certico">&#128202;</div><div><div class="certn">IT Project Management</div><div class="certi">Indian School of Business &middot; Coursera</div></div></div>
+    <div class="certc rv d2"><div class="certico">&#128300;</div><div><div class="certn">Business Analysis Fundamentals (ECBA / CCBA / CBAP)</div><div class="certi">Udemy</div></div></div>
+    <div class="certc rv"><div class="certico">&#129302;</div><div><div class="certn">Artificial Intelligence &amp; Machine Learning for Business</div><div class="certi">Analytics Vidhya</div></div></div>
+    <div class="certc rv d1"><div class="certico">&#10024;</div><div><div class="certn">ChatGPT &amp; Generative AI: Prompt Engineering for Business</div><div class="certi">Udemy</div></div></div>
+    <div class="certc rv d2"><div class="certico">&#129504;</div><div><div class="certn">The Complete Generative AI for Business Analysis</div><div class="certi">Udemy</div></div></div>
+    <div class="certc rv"><div class="certico">&#128200;</div><div><div class="certn">Machine Learning A-Z: AI, Python &amp; R</div><div class="certi">Udemy</div></div></div>
+  </div>
+  <div class="edulist rv">
+    <div class="edui"><div class="eduico">&#127891;</div><div><div class="edud">MBA &mdash; Operations Management &amp; Information Systems</div><div class="edus">Symbiosis Institute of Management Studies, Pune</div><div class="eduy">2019 &ndash; 2021</div></div></div>
+    <div class="edui"><div class="eduico">&#127891;</div><div><div class="edud">B.E. &mdash; Information Technology</div><div class="edus">Army Institute of Technology, Pune</div><div class="eduy">2011 &ndash; 2015</div></div></div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="sec consec" id="contact">
+  <div class="conlay">
+    <div>
+      <div class="seye" style="color:var(--goldl)">Get in touch</div>
+      <div class="stitle t" style="color:rgba(255,255,255,0.9)">Let&rsquo;s work<br>together</div>
+      <p class="conintro">Whether you have a project, want to discuss a role, or simply want to connect &mdash; I am always open to a good conversation.</p>
+      <div class="conbtns">
+        <a href="tel:+919307913045" class="btn bg">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 9.8 19.79 19.79 0 01.01 1.17 2 2 0 012 .01h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.09 7.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
+          Call Now
+        </a>
+        <a href="https://wa.me/919307913045?text=Hi%20Shad%2C%20I%20came%20across%20your%20portfolio%20and%20would%20love%20to%20connect!" target="_blank" class="btn bw">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+          WhatsApp
+        </a>
+        <a href="https://drive.google.com/uc?export=download&id=1y4zHi9BeO5oA9gV5_DoUQ0TBwxSoQJJW" target="_blank" class="btn" style="background:transparent;color:rgba(255,255,255,0.8);border:1.5px solid rgba(255,255,255,0.3)">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+          Download CV
+        </a>
+      </div>
+    </div>
+    <div class="conlinks">
+      <a href="tel:+919307913045" class="clink"><div class="clico" style="background:rgba(255,255,255,0.1)">&#128222;</div><div><div class="cllbl">Phone</div><div class="clval">+91 93079 13045</div></div><div class="clarr">&#8594;</div></a>
+      <a href="https://wa.me/919307913045?text=Hi%20Shad%2C%20I%20came%20across%20your%20portfolio%20and%20would%20love%20to%20connect!" target="_blank" class="clink"><div class="clico" style="background:rgba(37,211,102,0.2)">&#128172;</div><div><div class="cllbl">WhatsApp</div><div class="clval">Message me directly</div></div><div class="clarr">&#8594;</div></a>
+      <a href="mailto:shadkhan.job@gmail.com?subject=Let's%20connect!" class="clink"><div class="clico" style="background:rgba(255,255,255,0.08)">&#9993;&#65039;</div><div><div class="cllbl">Email</div><div class="clval">shadkhan.job@gmail.com</div></div><div class="clarr">&#8594;</div></a>
+      <a href="https://linkedin.com/in/shadkhan1993" target="_blank" class="clink"><div class="clico" style="background:rgba(10,102,194,0.3)">&#128188;</div><div><div class="cllbl">LinkedIn</div><div class="clval">linkedin.com/in/shadkhan1993</div></div><div class="clarr">&#8594;</div></a>
+      <a href="https://drive.google.com/uc?export=download&id=1y4zHi9BeO5oA9gV5_DoUQ0TBwxSoQJJW" target="_blank" class="clink" style="border-color:rgba(184,134,46,0.4)"><div class="clico" style="background:rgba(184,134,46,0.2)">&#128196;</div><div><div class="cllbl">Resume / CV</div><div class="clval" style="color:var(--goldl)">Download PDF</div></div><div class="clarr" style="color:var(--goldl)">&#8595;</div></a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div>
+    <div class="fname">Shad Khan</div>
+    <div class="fsub">Senior Business Analyst &amp; Product Consultant &nbsp;&middot;&nbsp; Bengaluru, India</div>
+  </div>
+  <div class="flinks">
+    <a href="tel:+919307913045">+91 93079 13045</a>
+    <a href="mailto:shadkhan.job@gmail.com">shadkhan.job@gmail.com</a>
+    <a href="https://linkedin.com/in/shadkhan1993" target="_blank">LinkedIn</a>
+    <a href="https://drive.google.com/uc?export=download&id=1y4zHi9BeO5oA9gV5_DoUQ0TBwxSoQJJW" target="_blank">Download CV</a>
+  </div>
+</footer>
+
+<script>
+document.addEventListener('contextmenu',e=>e.preventDefault());
+document.addEventListener('keydown',e=>{if((e.ctrlKey||e.metaKey)&&(e.key==='+'||e.key==='-'||e.key==='='||e.key==='0'))e.preventDefault();if(e.key==='F12'||(e.ctrlKey&&e.shiftKey&&(e.key==='I'||e.key==='J'||e.key==='C')))e.preventDefault()});
+document.addEventListener('wheel',e=>{if(e.ctrlKey)e.preventDefault()},{passive:false});
+document.addEventListener('gesturestart',e=>e.preventDefault());
+document.addEventListener('gesturechange',e=>e.preventDefault());
+const nav=document.getElementById('nav'),ham=document.getElementById('ham'),mm=document.getElementById('mm');
+window.addEventListener('scroll',()=>nav.classList.toggle('sc',scrollY>20));
+ham.addEventListener('click',()=>{ham.classList.toggle('op');mm.classList.toggle('op')});
+function cm(){ham.classList.remove('op');mm.classList.remove('op')}
+const obs=new IntersectionObserver(es=>{es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('vis');obs.unobserve(e.target)}})},{threshold:0.08,rootMargin:'0px 0px -30px 0px'});
+document.querySelectorAll('.rv').forEach(el=>obs.observe(el));
+document.querySelectorAll('a[href^="#"]').forEach(a=>a.addEventListener('click',e=>{const id=a.getAttribute('href').slice(1),el=document.getElementById(id);if(el){e.preventDefault();cm();el.scrollIntoView({behavior:'smooth'})}}));
+</script>
+</body>
+</html>
